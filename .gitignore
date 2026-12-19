@@ -1,0 +1,20 @@
+# Rust / Cargo
+/target
+src-tauri/target
+**/*.rs.bk
+
+# Node / Vite
+node_modules/
+dist/
+*.local
+
+# SQLite / local runtime data
+*.db
+*.db-shm
+*.db-wal
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
