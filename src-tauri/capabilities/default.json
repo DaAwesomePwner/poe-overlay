@@ -1,0 +1,12 @@
+{
+  "identifier": "default",
+  "description": "Local inspector and overlay may subscribe to native state updates.",
+  "windows": [
+    "main",
+    "overlay"
+  ],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten"
+  ]
+}
